@@ -1,40 +1,29 @@
-# Kleine Vleugels — versie 15
+# Kleine Vleugels Kinderopvang
 
-Deze volledige website bevat het werkende Web3Forms-contactformulier uit versie 14 en de nieuwe instellingen voor herkenbaarheid in Google.
+Dit pakket bevat de complete website voor kleinevleugels.nl. In `docs` staan de 24 webpagina’s met de bijbehorende bestanden. Je kunt het pakket direct gebruiken zonder installatiestappen of een build.
 
-## Uploaden
+## Publiceren via jullie bestaande GitHub Pages
 
-1. Pak deze ZIP uit.
-2. Open de hoofdmap van https://github.com/KleineVleugels/kleine-vleugels-kinderopvang.
-3. Upload de map docs en README.md over de bestaande bestanden via Add file > Upload files. Vooraf wissen is niet nodig.
-4. Klik Commit changes en wacht tot GitHub Pages de website heeft gepubliceerd.
+1. Pak de zip uit. Je ziet de map `docs` en dit bestand.
+2. Open de [bestaande repository](https://github.com/KleineVleugels/kleine-vleugels-kinderopvang) op de branch `main`. Blijf in de hoofdmap.
+3. Kies **Add file** en dan **Upload files**. Sleep de uitgepakte map `docs` en `README.md` naar het uploadvak. Controleer of je `docs/index.html` ziet. Als je `docs/docs/index.html` ziet, ga je één map terug.
+4. Controleer de wijzigingen en kies **Commit changes** als je wilt publiceren. Laat de instelling voor GitHub Pages op `main` en `/docs` staan. Het bestand `docs/CNAME` blijft verwijzen naar kleinevleugels.nl.
+5. Controleer na publicatie de [homepage](https://kleinevleugels.nl/), de [maandbedragen](https://kleinevleugels.nl/tarieven/) en de [kennismaking](https://kleinevleugels.nl/contact/?onderwerp=kennismaken) op je telefoon. Vernieuw de pagina als je de oude versie nog ziet.
 
-GitHub Pages blijft ingesteld op main /docs. Het domein en HTTPS veranderen niet.
+De bronbestanden voor jullie eerdere ontwikkelomgeving buiten `docs` mogen blijven staan. De nieuwe pagina’s gebruiken de oude rekenmodules en eerdere sfeerbeelden niet meer. Oude bestanden die niet worden overschreven kunnen nog wel bereikbaar zijn via hun rechtstreekse URL.
 
-## Daarna in Google Search Console
+## Als je de website op Netlify wilt bekijken
 
-De al aangemelde sitemap is https://kleinevleugels.nl/sitemap.xml. Als de status Succesvol is, laat die bestaande vermelding staan. Dezelfde URL bevat nu de actuele lijst met 21 indexeerbare pagina's. Bedankpagina's en de foutpagina zijn uitgesloten.
+Sleep alleen de uitgepakte map `docs` naar Netlify Drop. In die map staat de startpagina. De canonieke links voor zoekmachines, de sitemap en de bevestiging na het verzenden van een bericht verwijzen naar het eigen domein kleinevleugels.nl. Voor de bestaande site hoef je geen hosting of domeininstelling te veranderen.
 
-1. Plak https://kleinevleugels.nl/ in de URL-inspectiebalk bovenaan.
-2. Klik Live URL testen. Controleer dat de pagina bereikbaar en indexeerbaar is.
-3. Klik Indexering aanvragen.
-4. Vraag eventueel ook indexering aan voor de sterk gewijzigde contact- en privacypagina. Dagelijks dezelfde URL opnieuw aanvragen versnelt het crawlen niet.
-5. Geef Google enkele dagen tot weken om titel, sitenaam en icoon bij te werken. Google bepaalt zelf de uiteindelijke weergave en positie. Een korte verwerkingsmelding in het rapport Pagina's is op zichzelf geen bewijs van een fout.
+## Inhoud en controle
 
-De homepage verwijst naar een stabiel, vierkant vogelicoontje: https://kleinevleugels.nl/favicon.png (192 x 192). Er is ook een favicon.ico en een Apple-icoon. Het oorspronkelijke logo met woordmerk is behouden. De favicon is een vereenvoudigde vectorvariant voor kleine formaten. De homepage bevat WebSite-gegevens voor de gewenste sitenaam en Organization-gegevens met de bestaande naam, website, e-mail en het logo. Er zijn geen fictieve adressen of locaties toegevoegd.
+- De dagopvang voor 0 tot 4 jaar in Amsterdam en omgeving is in voorbereiding. Adres, startdatum, groepscapaciteit en LRK-nummer zijn nog niet vermeld.
+- Eén vaste opvangdag per week staat voor 46 uur per maand. Het tarief is € 12,07 per uur, inclusief luiers, eten, drinken en creatieve materialen. De maandbedragen zijn bruto. Controleer bij het vastleggen van de definitieve openingskalender of de contracturen nog kloppen.
+- De tien beleidsteksten, de downloads en het originele logo zijn vergeleken met de aangeleverde versie. Fotoverantwoording staat in `docs/images/fotografie.txt`. De beelden zijn sfeerfoto’s uit de beeldbank Pexels.
+- Het bestaande formulier gebruikt Web3Forms. Validatie, foutafhandeling en bevestiging zijn gecontroleerd met gesimuleerde reacties. Stuur na publicatie één eigen testbericht zonder kindgegevens om de aflevering in de mailbox te controleren. Deze website bewaart op de hosting geen lijst met inzendingen.
+- De navigatie, het zoeken, de links en de maandbedragen zijn automatisch gecontroleerd. De desktopweergave is nagekeken. Een visuele test op een echte telefoon staat nog open.
 
-Voor vindbaarheid op algemene lokale zoekopdrachten zijn later ook inhoudelijke pagina's over de bevestigde locaties en een Google Bedrijfsprofiel met de werkelijke bedrijfsgegevens van belang. Dit pakket maakt geen claim over een gegarandeerde positie in Google.
+## Onderhoud
 
-## Contactformulier
-
-Web3Forms is ingesteld met jullie publieke formulierkey. Het echte testbericht is door de dienst geaccepteerd; de ontvangen Gmail-testmail is op 21 oktober 2026 door ons bevestigd. Ouders gaan na positieve verwerking naar onze eigen bedankpagina. Bij een fout blijven de ingevulde gegevens staan en verschijnt een directe maillink. Dit pakket wijzigt het werkende verzendscript niet. Controleer na upload nog eenmaal het formulier vanaf de openbare website.
-
-## Controles
-
-De faviconformaten, alle lokale verwijzingen, de sitemap, canonical-URL's, metadata en JSON-LD zijn gecontroleerd. Het verzendscript, de publieke formulierkey, beleids-PDF's, fonts, logo en inhoudelijke pagina's zijn behouden. De favicon is als afbeelding visueel gecontroleerd. Een volledige live browsertest was in de maakomgeving niet beschikbaar; de openbare domeinnaam kon hier tijdens deze controle niet worden opgehaald.
-
-Officiële Google-uitleg:
-https://developers.google.com/search/docs/appearance/favicon-in-search
-https://developers.google.com/search/docs/appearance/site-names
-https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
-https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+De gedeelde opmaak staat in `docs/assets/website.css`. Voor menu’s en zoeken zie `docs/assets/site.js`. Het verzendscript staat in `docs/assets/contact.js`. Verwerk bij latere wijzigingen in prijs, uren of openingsstatus dezelfde gegevens op alle relevante pagina’s, ook in de veelgestelde vragen.
