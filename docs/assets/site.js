@@ -52,7 +52,7 @@ document.querySelectorAll('.library').forEach(section => {
   const choices = [...section.querySelectorAll('.filters button')];
   const count = section.querySelector('.count');
   const entries = [...section.querySelectorAll('[data-category]')].map(el => ({
-    el, text:fold(Array.from(el.children).map(child=>child.textContent).join(' '))
+    el, text:fold(Array.from(el.children).map(child=>child.textContent+' '+(child.dataset.extra||'')).join(' '))
   }));
   function filter() {
     const active = choices.find(btn => btn.getAttribute('aria-pressed') === 'true');
@@ -61,8 +61,10 @@ document.querySelectorAll('.library').forEach(section => {
     for (const {el,text} of entries) {
       el.hidden = !(words.every(w => text.includes(w)) && (active === choices[0] || active.textContent === el.dataset.category));
       if (!el.hidden) shown++;
+ 
       else if (el.tagName === 'DETAILS') el.open = false;
     }
+    section.querySelectorAll('.rubriek').forEach(group => { group.hidden = !group.querySelector('.topic:not([hidden])'); });
     const kind = section.dataset.kind;
     count.textContent = shown ? shown + ' ' + (shown === 1 ? kind === 'vragen' ? 'vraag' : 'onderwerp' : kind) : 'Geen resultaten. Kies ‘Alles’ of probeer een ander zoekwoord.';
   }
